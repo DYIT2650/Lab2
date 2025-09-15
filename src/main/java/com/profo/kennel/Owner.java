@@ -1,4 +1,4 @@
-package com;
+package com.profo.kennel;
 
 public class Owner {
 
@@ -24,5 +24,5 @@ public class Owner {
         return String.format("%s %s, %s", streetAddress, city, state);
     }
     
-    
+
 }

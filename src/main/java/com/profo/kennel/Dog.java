@@ -4,16 +4,18 @@ public class Dog {
     
     private String name;
     private double weight;
-    private String owner;
-    private String address;
+    private Owner owner;
 
     //Add a constructor method that assigns values to all properties
 
-    public Dog(String name, double weight, String owner, String address){
+    public Dog(String name, double weight, Owner owner){
         this.name = name;
         this.weight = weight;
         this.owner = owner;
-        this.address = address;
+    }
+
+    public String getOwnerName(){
+        return owner.getName();
     }
     
     public void eat(double amount){
@@ -38,5 +40,10 @@ public class Dog {
         }else{
             return "WOOF!!!";
         }
+    }
+
+    @Override
+    public String toString() {
+        return String.format("%s %s", name, owner.getFullAddress());
     }
 }
